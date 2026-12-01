@@ -10,7 +10,7 @@ name: tracewick-agent
 
 services:
   pyroscope:
-    image: grafana/pyroscope:2.4.2
+    image: grafana/pyroscope:2.4.4
     # Distroless: poll /ready from the host (see docker/wait-for-url.sh).
     ports:
       - 127.0.0.1:4040:4040

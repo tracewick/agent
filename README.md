@@ -14,7 +14,7 @@ PHP applications write **spool v2** files; this agent claims them, aggregates,
 encodes **pprof**, and pushes via the Pyroscope Push API.
 
 > [!WARNING]
-> **Release candidate (`1.0.0-rc.1`).** Pin the candidate explicitly and read the
+> **Release candidate (`1.0.0-rc.2`).** Pin the candidate explicitly and read the
 > changelog before upgrading from 0.2. Flags, defaults and operational behaviour
 > may still need compatibility fixes during RC validation; the stable contract
 > starts with final 1.0.0. Capacity evidence lives in
@@ -129,7 +129,7 @@ The commands below become usable after the candidate's release workflow publishe
 Archives ship the binary as `tracewick-agent`:
 
 ```bash
-VER=1.0.0-rc.1
+VER=1.0.0-rc.2
 ARCH=amd64   # or arm64
 ARCHIVE="tracewick-agent_${VER}_linux_${ARCH}.tar.gz"
 curl -fsSL -o "$ARCHIVE" \
@@ -148,13 +148,13 @@ tracewick-agent version
 ### Container (GHCR)
 
 ```bash
-docker pull ghcr.io/tracewick/agent:1.0.0-rc.1
+docker pull ghcr.io/tracewick/agent:1.0.0-rc.2
 # pin by digest in production when possible:
 # docker pull ghcr.io/tracewick/agent@sha256:…
 ```
 
 Compose / Kubernetes examples (UID-compatible): [`deploy/`](deploy/).
-RC images have versioned tags (`1.0.0-rc.1` and `v1.0.0-rc.1`); they do not update `latest`.
+RC images have versioned tags (`1.0.0-rc.2` and `v1.0.0-rc.2`); they do not update `latest`.
 
 ## Configure and run
 
@@ -257,7 +257,7 @@ docker run --rm --user "$(id -u):$(id -g)" \
   -e TRACEWICK_SPOOL_DIR=/var/spool/tracewick \
   -e TRACEWICK_PYROSCOPE_URL=https://pyroscope.example \
   -e TRACEWICK_PYROSCOPE_PASSWORD \
-  ghcr.io/tracewick/agent:1.0.0-rc.1 run --reader-id=sidecar-1
+  ghcr.io/tracewick/agent:1.0.0-rc.2 run --reader-id=sidecar-1
 ```
 
 For a one-shot pass, append `--once`. Compose and Kubernetes manifests:

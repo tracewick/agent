@@ -10,7 +10,7 @@ engineering and release discipline as
 files, aggregates them, encodes **pprof**, and pushes to Pyroscope. The PHP
 library and `tracewick-drain` remain the spool writers / reference drain.
 
-> **Release candidate (`1.0.0-rc.1`).** Capacity evidence (agent as reader) lives in
+> **Release candidate (`1.0.0-rc.2`).** Capacity evidence (agent as reader) lives in
 > [`tracewick/benchmarks`](https://github.com/tracewick/benchmarks). Do not claim
 > production / highload readiness. Operational env parity is included; socket
 > hand-off remains v1.1+. Signed-release configuration is described below.

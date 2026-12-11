@@ -5,6 +5,14 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.0.0-rc.2](https://github.com/tracewick/agent/compare/v1.0.0-rc.1...v1.0.0-rc.2) (2026-12-11)
+
+
+### Fixed
+
+* build agent with Go 1.27.5 ([e440772](https://github.com/tracewick/agent/commit/e440772bfa11fa973ce4c833a0e2ffcd880b2c7f))
+* build agent with Go 1.27.5 ([d25fbdc](https://github.com/tracewick/agent/commit/d25fbdc2405a04a0d35f60fd8f115a69036e0c90))
+
 ## [1.0.0-rc.1](https://github.com/tracewick/agent/compare/v0.2.1...v1.0.0-rc.1) (2026-11-22)
 
 

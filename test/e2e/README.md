@@ -18,7 +18,7 @@ still runs (httptest). CI `e2e.yml` starts the stand and exports the env.
 
 ## Release posture
 
-README marks **release candidate (`1.0.0-rc.1`)**, not production readiness. Keep release cuts
+README marks **release candidate (`1.0.0-rc.2`)**, not production readiness. Keep release cuts
 (GoReleaser), honest unsigned notes until cosign, and soak via
 [`tracewick/benchmarks`](https://github.com/tracewick/benchmarks). E2E here
 covers stand, Toxiproxy chaos, Querier live, and Go + PHP-drain coexistence.

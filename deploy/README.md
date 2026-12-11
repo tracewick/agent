@@ -35,7 +35,7 @@ writes `/var/spool/tracewick`.
 | Source | Image |
 | --- | --- |
 | Local | `make docker-build` → `tracewick-agent:local` |
-| Release | `ghcr.io/tracewick/agent:<version>` (multi-arch amd64/arm64; candidate `1.0.0-rc.1`) |
+| Release | `ghcr.io/tracewick/agent:<version>` (multi-arch amd64/arm64; candidate `1.0.0-rc.2`) |
 
 Candidate images become available after publication. Prereleases do not move the
 stable `latest` tag; pin the candidate version or its verified image digest.

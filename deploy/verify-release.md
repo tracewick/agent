@@ -39,7 +39,7 @@ Choose an actual signed release in GitHub Releases; replace the example version.
 Use a new directory and download the four matching assets:
 
 ```bash
-VER=1.0.0-rc.1   # example only; this does not imply that this release exists
+VER=1.0.0-rc.2   # example only; this does not imply that this release exists
 ARCH=amd64      # or arm64
 ARCHIVE="tracewick-agent_${VER}_linux_${ARCH}.tar.gz"
 gh release download "v${VER}" --repo tracewick/agent \
